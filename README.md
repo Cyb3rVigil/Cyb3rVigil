@@ -1,22 +1,22 @@
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=venom&color=0:050b0a,35:06251a,70:08733f,100:00ff88&height=230&section=header&text=CYB3RVIGIL&fontSize=66&fontColor=eafff4&animation=fadeIn&fontAlignY=36&desc=WEB%20SECURITY%20%2F%2F%20OFFENSIVE%20SECURITY%20%2F%2F%20PYTHON&descAlignY=63&descSize=14&descColor=8dffc1" width="100%" alt="Cyb3rVigil cybersecurity banner" />
+  <img src="https://capsule-render.vercel.app/api?type=venom&color=0:080d12,28:09251d,58:075b3c,100:00e68a&height=240&section=header&text=CYB3RVIGIL&fontSize=68&fontColor=f0fff8&animation=fadeIn&fontAlignY=36&desc=SOFTWARE%20DEVELOPMENT%20%20%7C%20%20CYBERSECURITY%20%20%7C%20%20SECURITY%20RESEARCH&descAlignY=64&descSize=13&descColor=9fffd1" width="100%" alt="Cyb3rVigil developer and cybersecurity banner" />
 </p>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=19&duration=2600&pause=850&color=00FF88&center=true&vCenter=true&width=760&height=48&lines=Abhinav+Satsangi+%7C+Cyb3rVigil;B.Tech+CSE+%7C+Aspiring+Penetration+Tester;Web+Application+Security+%7C+Linux+%7C+Networking;Learn.+Break+in+Labs.+Document.+Improve." alt="Animated cybersecurity introduction" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=19&duration=2600&pause=900&color=00E68A&center=true&vCenter=true&width=820&height=48&lines=Abhinav+Satsangi+%7C+Cyb3rVigil;B.Tech+CSE+Student+%7C+Aspiring+Penetration+Tester;Building+with+Code.+Learning+through+Security.;Explore.+Engineer.+Test.+Document.+Improve." alt="Developer and cybersecurity introduction" />
 </p>
 
 <p align="center">
-  <a href="https://github.com/Cyb3rVigil?tab=repositories"><img src="https://img.shields.io/badge/REPOSITORIES-EXPLORE-07140f?style=for-the-badge&logo=github&logoColor=00ff88" alt="Explore repositories" /></a>
-  <a href="https://tryhackme.com/p/Cyb3rV1gil"><img src="https://img.shields.io/badge/TRYHACKME-LEARNING_PATH-07140f?style=for-the-badge&logo=tryhackme&logoColor=00ff88" alt="TryHackMe learning profile" /></a>
-  <a href="mailto:official.cyb3rvigil@gmail.com"><img src="https://img.shields.io/badge/CONTACT-EMAIL-07140f?style=for-the-badge&logo=gmail&logoColor=00ff88" alt="Email contact" /></a>
+  <a href="https://github.com/Cyb3rVigil?tab=repositories"><img src="https://img.shields.io/badge/PROJECTS-EXPLORE-081710?style=for-the-badge&logo=github&logoColor=00e68a" alt="Explore projects" /></a>
+  <a href="https://tryhackme.com/p/Cyb3rV1gil"><img src="https://img.shields.io/badge/TRYHACKME-LEARNING_PROFILE-081710?style=for-the-badge&logo=tryhackme&logoColor=00e68a" alt="TryHackMe learning profile" /></a>
+  <a href="mailto:official.cyb3rvigil@gmail.com"><img src="https://img.shields.io/badge/CONTACT-EMAIL-081710?style=for-the-badge&logo=gmail&logoColor=00e68a" alt="Email contact" /></a>
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/FOCUS-Web%20Application%20Security-0b2118?style=flat-square&labelColor=07140f" alt="Web application security focus" />
-  <img src="https://img.shields.io/badge/OS-Kali%20Linux-0b2118?style=flat-square&labelColor=07140f" alt="Kali Linux" />
-  <img src="https://img.shields.io/badge/LANGUAGE-Python%20%7C%20Bash-0b2118?style=flat-square&labelColor=07140f" alt="Python and Bash" />
-  <img src="https://img.shields.io/badge/MINDSET-Always%20Learning-0b2118?style=flat-square&labelColor=07140f" alt="Always learning" />
+  <img src="https://img.shields.io/badge/DEVELOPMENT-Web%20%26%20Scripting-10251d?style=flat-square&labelColor=081710" alt="Web and scripting development" />
+  <img src="https://img.shields.io/badge/SECURITY-Web%20Application%20Security-10251d?style=flat-square&labelColor=081710" alt="Web application security" />
+  <img src="https://img.shields.io/badge/ENVIRONMENT-Linux%20%2F%20Kali-10251d?style=flat-square&labelColor=081710" alt="Linux and Kali environment" />
+  <img src="https://img.shields.io/badge/MINDSET-Always%20Learning-10251d?style=flat-square&labelColor=081710" alt="Always learning" />
 </p>
 
 ---
@@ -24,162 +24,213 @@
 <table>
   <tr>
     <td width="58%" valign="top">
-      <h2>01 / Operator profile</h2>
-      <p>Hey, I'm <strong>Abhinav Satsangi</strong> — also known as <strong>Cyb3rVigil</strong>.</p>
-      <p>I'm a B.Tech Computer Science student developing practical foundations in cybersecurity, web application security, Linux, networking, and scripting. I learn through authorised labs, small technical projects, and clear documentation.</p>
-      <p>My long-term goal is to become a skilled penetration tester who can assess applications methodically, explain security impact, and recommend practical fixes.</p>
+      <h2>01 / About me</h2>
+      <p>Hey! I'm <strong>Abhinav Satsangi</strong>, known online as <strong>Cyb3rVigil</strong>.</p>
+      <p>I'm a B.Tech Computer Science student interested in the intersection of <strong>software engineering and cybersecurity</strong>. I enjoy understanding how applications are designed, how systems communicate, and how security weaknesses can be identified and fixed.</p>
+      <p>I'm building my skills through programming, practical projects, authorised security labs, and technical documentation. My long-term goal is to become a strong penetration tester with a solid developer's understanding of the systems I assess.</p>
     </td>
     <td width="42%" valign="top">
-      <h2>02 / System terminal</h2>
-      <pre><code>cyb3rvigil@lab:~$ whoami
+      <h2>02 / Terminal identity</h2>
+      <pre><code>┌──(cyb3rvigil㉿lab)-[~]
+└─$ ./profile --summary
 
-ROLE      student / aspiring pentester
-FOCUS     web & network security
-LEARNING  Linux, HTTP, Python, Bash
-PRACTICE  authorised labs & CTFs
-OUTPUT    notes, tools, reports
+IDENTITY   Abhinav Satsangi
+EDUCATION  B.Tech | Computer Science
+TRACK      Development + Cybersecurity
+BUILD      Web apps | Scripts | Projects
+SECURITY   Web | Network | Linux
+LEARNING   Python | JavaScript | Bash
+STATUS     Learning. Building. Improving.
 
-[!] Scope first. Test responsibly.</code></pre>
+[+] Curiosity is the attack surface.</code></pre>
     </td>
   </tr>
 </table>
 
-## 03 / Current attack surface — learning focus
+## 03 / Two tracks. One engineering mindset.
 
 <table>
   <tr>
     <td width="50%" valign="top">
-      **WEB APPLICATION SECURITY**
-
-      - HTTP requests, responses, headers
-      - Authentication and session concepts
-      - Access control and input validation
-      - OWASP Top 10 concepts
+      <h3>⌘ Software development</h3>
+      <p><strong>Design · Build · Debug · Improve</strong></p>
+      - Frontend fundamentals with HTML, CSS, and JavaScript
+      - Programming and scripting with Python, C, and Bash
+      - Browser storage, application logic, and user workflows
+      - Git, GitHub, project structure, and documentation
+      - Building practical projects with maintainability in mind
     </td>
     <td width="50%" valign="top">
-      **NETWORK & LINUX**
-
-      - TCP/IP, DNS, ports and protocols
-      - Network discovery and traffic analysis
-      - Linux CLI, permissions and processes
-      - Shell fundamentals and system workflows
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      **SECURITY TESTING**
-
-      - Reconnaissance and enumeration
-      - Vulnerability analysis in safe labs
-      - Evidence collection and validation
-      - Clear findings and remediation notes
-    </td>
-    <td width="50%" valign="top">
-      **AUTOMATION & DEVELOPMENT**
-
-      - Python and Bash scripting
-      - JavaScript fundamentals
-      - Git, GitHub and project documentation
-      - Small utilities for repeatable tasks
+      <h3>⌁ Cybersecurity</h3>
+      <p><strong>Understand · Enumerate · Validate · Report</strong></p>
+      - Web application security and HTTP fundamentals
+      - Networking, TCP/IP, DNS, and service discovery
+      - Linux fundamentals and security tooling
+      - Reconnaissance and vulnerability analysis in authorised labs
+      - Evidence collection, technical reporting, and remediation
     </td>
   </tr>
 </table>
 
-## 04 / Technical arsenal
+## 04 / Technology stack
 
 <p align="center">
-  <strong>Languages · Development · Operating Systems</strong><br />
-  <img src="https://skillicons.dev/icons?i=python,bash,c,js,html,css,linux,kali,git,github,vscode&theme=dark" alt="Python, Bash, C, JavaScript, HTML, CSS, Linux, Kali Linux, Git, GitHub and VS Code" />
+  <strong>Programming languages & web</strong><br /><br />
+  <img src="https://skillicons.dev/icons?i=python,c,bash,js,html,css&theme=dark" alt="Python, C, Bash, JavaScript, HTML and CSS" />
 </p>
 
 <p align="center">
-  <strong>Security tools and platforms in my learning stack</strong><br /><br />
-  <img src="https://img.shields.io/badge/Nmap-07140f?style=for-the-badge&logo=gnu-bash&logoColor=00ff88" alt="Nmap" />
-  <img src="https://img.shields.io/badge/Burp%20Suite-07140f?style=for-the-badge&logo=burpsuite&logoColor=00ff88" alt="Burp Suite" />
-  <img src="https://img.shields.io/badge/Wireshark-07140f?style=for-the-badge&logo=wireshark&logoColor=00ff88" alt="Wireshark" />
-  <img src="https://img.shields.io/badge/Metasploit-07140f?style=for-the-badge&logo=metasploit&logoColor=00ff88" alt="Metasploit" />
-  <img src="https://img.shields.io/badge/OWASP-07140f?style=for-the-badge&logo=owasp&logoColor=00ff88" alt="OWASP" />
+  <strong>Systems, development tools & workflow</strong><br /><br />
+  <img src="https://skillicons.dev/icons?i=linux,kali,git,github,vscode&theme=dark" alt="Linux, Kali Linux, Git, GitHub and Visual Studio Code" />
 </p>
 
-<p align="center"><sub>Tools shown represent my current learning/practice stack—not a claim of professional proficiency. See individual repositories for hands-on work and documentation.</sub></p>
+<p align="center">
+  <strong>Cybersecurity tools & frameworks in my learning stack</strong><br /><br />
+  <img src="https://img.shields.io/badge/Nmap-081710?style=for-the-badge&logo=gnu-bash&logoColor=00e68a" alt="Nmap" />
+  <img src="https://img.shields.io/badge/Burp%20Suite-081710?style=for-the-badge&logo=burpsuite&logoColor=00e68a" alt="Burp Suite" />
+  <img src="https://img.shields.io/badge/Wireshark-081710?style=for-the-badge&logo=wireshark&logoColor=00e68a" alt="Wireshark" />
+  <img src="https://img.shields.io/badge/Metasploit-081710?style=for-the-badge&logo=metasploit&logoColor=00e68a" alt="Metasploit" />
+  <img src="https://img.shields.io/badge/OWASP-081710?style=for-the-badge&logo=owasp&logoColor=00e68a" alt="OWASP" />
+</p>
 
-## 05 / Selected projects
+<p align="center"><sub>This is my current technology and learning stack. I distinguish tools I am exploring from skills demonstrated in my repositories and practical work.</sub></p>
+
+## 05 / Featured engineering work
 
 <table>
   <tr>
     <td width="50%" valign="top">
-      <h3>01 — Security field notes</h3>
-      <p><strong>Junior Penetration Tester Notes</strong></p>
-      <p>Structured notes for networking, Linux, web security, authorised lab practice, and remediation-focused learning.</p>
-      <a href="https://github.com/Cyb3rVigil/jr-penetration-tester-notes"><img src="https://img.shields.io/badge/OPEN_REPOSITORY-00b86b?style=for-the-badge&logo=github&logoColor=white" alt="Open security notes repository" /></a>
+      <h3>01 · StudySphere</h3>
+      <p><strong>Productivity web application</strong></p>
+      <p>A browser-based study planner featuring task management, a Pomodoro timer, progress tracking, achievements, and LocalStorage persistence.</p>
+      <p><img src="https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white" alt="HTML5" /> <img src="https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white" alt="CSS3" /> <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" alt="JavaScript" /></p>
+      <a href="https://github.com/Cyb3rVigil/studysphere">↗ View source repository</a>
     </td>
     <td width="50%" valign="top">
-      <h3>02 — Productivity application</h3>
-      <p><strong>StudySphere</strong></p>
-      <p>Vanilla JavaScript study planner with task management, Pomodoro timer, progress tracking, and browser-based storage.</p>
-      <a href="https://github.com/Cyb3rVigil/studysphere"><img src="https://img.shields.io/badge/OPEN_REPOSITORY-00b86b?style=for-the-badge&logo=github&logoColor=white" alt="Open StudySphere repository" /></a>
+      <h3>02 · Portfolio</h3>
+      <p><strong>Personal developer portfolio</strong></p>
+      <p>A personal website and case-study workspace for presenting projects, technical interests, and development work.</p>
+      <p><img src="https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white" alt="HTML5" /> <img src="https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white" alt="CSS3" /> <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" alt="JavaScript" /></p>
+      <a href="https://github.com/Cyb3rVigil/Portfolio">↗ View source repository</a>
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <h3>03 — Machine learning capstone</h3>
-      <p><strong>FlyRank ML Internship</strong></p>
-      <p>ML notebooks and experiments covering content-opportunity scoring, validation, model evaluation, and a documented capstone.</p>
-      <a href="https://github.com/Cyb3rVigil/flyrank-ml-internship"><img src="https://img.shields.io/badge/OPEN_REPOSITORY-00b86b?style=for-the-badge&logo=github&logoColor=white" alt="Open FlyRank repository" /></a>
+      <h3>03 · FlyRank ML Internship</h3>
+      <p><strong>Machine-learning capstone</strong></p>
+      <p>Research notebooks and experiments involving content-opportunity scoring, model validation, evaluation, and documented limitations.</p>
+      <p><img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python" /> <img src="https://img.shields.io/badge/Jupyter-F37626?style=flat-square&logo=jupyter&logoColor=white" alt="Jupyter" /></p>
+      <a href="https://github.com/Cyb3rVigil/flyrank-ml-internship">↗ View source repository</a>
     </td>
     <td width="50%" valign="top">
-      <h3>04 — Personal website</h3>
-      <p><strong>Portfolio</strong></p>
-      <p>Personal portfolio and case-study workspace built with HTML, CSS, and JavaScript.</p>
-      <a href="https://github.com/Cyb3rVigil/Portfolio"><img src="https://img.shields.io/badge/OPEN_REPOSITORY-00b86b?style=for-the-badge&logo=github&logoColor=white" alt="Open portfolio repository" /></a>
+      <h3>04 · Junior Penetration Tester Notes</h3>
+      <p><strong>Cybersecurity learning workspace</strong></p>
+      <p>A structured repository for networking, Linux, web-security concepts, authorised lab notes, evidence, and remediation-focused learning.</p>
+      <p><img src="https://img.shields.io/badge/Networking-0b6e4f?style=flat-square" alt="Networking" /> <img src="https://img.shields.io/badge/Linux-0b6e4f?style=flat-square" alt="Linux" /> <img src="https://img.shields.io/badge/Web%20Security-0b6e4f?style=flat-square" alt="Web security" /></p>
+      <a href="https://github.com/Cyb3rVigil/jr-penetration-tester-notes">↗ View learning repository</a>
     </td>
   </tr>
 </table>
 
-## 06 / Security assessment workflow
+## 06 / Engineering workflow
+
+<table>
+  <tr>
+    <td align="center" width="20%">
+      <strong>01</strong><br />PLAN
+    </td>
+    <td align="center" width="20%">
+      <strong>02</strong><br />DESIGN
+    </td>
+    <td align="center" width="20%">
+      <strong>03</strong><br />BUILD
+    </td>
+    <td align="center" width="20%">
+      <strong>04</strong><br />TEST
+    </td>
+    <td align="center" width="20%">
+      <strong>05</strong><br />DOCUMENT
+    </td>
+  </tr>
+</table>
+
+I aim to write understandable code, keep projects organised, validate inputs, test important workflows, and document setup and limitations so that other people can reproduce my work.
+
+## 07 / Security assessment methodology
 
 <p align="center">
-  <img src="https://img.shields.io/badge/01-SCOPE-07140f?style=for-the-badge" alt="Step 1 scope" />
-  <img src="https://img.shields.io/badge/02-RECON-07140f?style=for-the-badge" alt="Step 2 reconnaissance" />
-  <img src="https://img.shields.io/badge/03-ENUMERATION-07140f?style=for-the-badge" alt="Step 3 enumeration" />
-  <img src="https://img.shields.io/badge/04-VALIDATION-07140f?style=for-the-badge" alt="Step 4 validation" />
-  <img src="https://img.shields.io/badge/05-REPORT-07140f?style=for-the-badge" alt="Step 5 reporting" />
+  <img src="https://img.shields.io/badge/01-SCOPE-081710?style=for-the-badge" alt="Scope" />
+  <img src="https://img.shields.io/badge/02-RECON-081710?style=for-the-badge" alt="Reconnaissance" />
+  <img src="https://img.shields.io/badge/03-ENUMERATE-081710?style=for-the-badge" alt="Enumeration" />
+  <img src="https://img.shields.io/badge/04-VALIDATE-081710?style=for-the-badge" alt="Validation" />
+  <img src="https://img.shields.io/badge/05-REPORT-081710?style=for-the-badge" alt="Reporting" />
 </p>
 
-| Phase | What I aim to do |
+| Phase | Practical objective |
 |---|---|
-| **Scope** | Confirm written permission, target boundaries, and rules of engagement. |
-| **Recon** | Understand the authorised target and its exposed attack surface. |
-| **Enumeration** | Identify services, technologies, endpoints, and relevant inputs. |
-| **Validation** | Verify potential weaknesses safely and collect sanitised evidence. |
-| **Reporting** | Explain impact, reproducible observations, and remediation. |
+| **Scope** | Confirm permission, target boundaries, and rules of engagement. |
+| **Reconnaissance** | Understand the authorised application's or system's exposed surface. |
+| **Enumeration** | Identify relevant services, technologies, endpoints, and inputs. |
+| **Validation** | Verify potential weaknesses safely and preserve sanitised evidence. |
+| **Reporting** | Explain impact, reproduction steps, root cause, and remediation. |
 
-<p align="center"><sub>All security testing is limited to systems I own, intentionally vulnerable labs, CTF environments, or targets for which I have explicit authorisation.</sub></p>
+<details>
+  <summary><strong>My responsible testing principles</strong></summary>
 
-## 07 / GitHub telemetry
+  - Test only systems I own, intentionally vulnerable labs, CTFs, or targets with explicit authorisation.
+  - Respect scope, rate limits, and disclosure policies.
+  - Never publish credentials, private data, session tokens, or unapproved findings.
+  - Prefer minimal, reproducible validation over disruptive testing.
+  - Include defensive recommendations with technical findings.
+</details>
+
+## 08 / Current learning roadmap
+
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      **DEVELOPER TRACK**
+
+      - Strengthen Python and JavaScript
+      - Build and improve practical web applications
+      - Learn debugging, testing, and clean code practices
+      - Create small automation utilities
+    </td>
+    <td width="50%" valign="top">
+      **CYBERSECURITY TRACK**
+
+      - Strengthen networking and Linux fundamentals
+      - Study HTTP and modern web application security
+      - Practise reconnaissance and vulnerability analysis in labs
+      - Improve technical write-ups and reporting
+    </td>
+  </tr>
+</table>
+
+## 09 / GitHub analytics
 
 <p align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=Cyb3rVigil&show_icons=true&theme=transparent&hide_border=true&title_color=00ff88&icon_color=00ff88&text_color=c9d1d9&rank_icon=github" alt="GitHub contribution statistics" />
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Cyb3rVigil&layout=compact&theme=transparent&hide_border=true&title_color=00ff88&text_color=c9d1d9&langs_count=6" alt="Most used programming languages" />
+  <img height="170" src="https://github-readme-stats.vercel.app/api?username=Cyb3rVigil&show_icons=true&theme=transparent&hide_border=true&title_color=00e68a&icon_color=00e68a&text_color=c9d1d9&rank_icon=github" alt="GitHub statistics" />
+  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Cyb3rVigil&layout=compact&theme=transparent&hide_border=true&title_color=00e68a&text_color=c9d1d9&langs_count=6" alt="Most used languages" />
 </p>
 
 <p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=Cyb3rVigil&theme=transparent&hide_border=true&ring=00ff88&fire=00ff88&currStreakLabel=00ff88" alt="GitHub contribution streak" />
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=Cyb3rVigil&theme=transparent&hide_border=true&ring=00e68a&fire=00e68a&currStreakLabel=00e68a" alt="GitHub contribution streak" />
 </p>
 
-## 08 / Connect to the operator
+## 10 / Connect
 
 <p align="center">
-  <a href="https://github.com/Cyb3rVigil"><img src="https://img.shields.io/badge/GitHub-Follow%20my%20work-07140f?style=for-the-badge&logo=github&logoColor=00ff88" alt="GitHub profile" /></a>
-  <a href="https://tryhackme.com/p/Cyb3rV1gil"><img src="https://img.shields.io/badge/TryHackMe-Training%20profile-07140f?style=for-the-badge&logo=tryhackme&logoColor=00ff88" alt="TryHackMe profile" /></a>
-  <a href="mailto:official.cyb3rvigil@gmail.com"><img src="https://img.shields.io/badge/Email-Get%20in%20touch-07140f?style=for-the-badge&logo=gmail&logoColor=00ff88" alt="Email Abhinav" /></a>
-</p>
-
-<p align="center">
-  <strong>STAY CURIOUS · THINK CRITICALLY · TEST ETHICALLY</strong><br />
-  <sub>"Understand the system. Find the weakness. Help make it stronger."</sub>
+  <a href="https://github.com/Cyb3rVigil"><img src="https://img.shields.io/badge/GitHub-Projects%20%26%20Code-081710?style=for-the-badge&logo=github&logoColor=00e68a" alt="GitHub" /></a>
+  <a href="https://tryhackme.com/p/Cyb3rV1gil"><img src="https://img.shields.io/badge/TryHackMe-Lab%20Learning-081710?style=for-the-badge&logo=tryhackme&logoColor=00e68a" alt="TryHackMe" /></a>
+  <a href="mailto:official.cyb3rvigil@gmail.com"><img src="https://img.shields.io/badge/Email-Contact-081710?style=for-the-badge&logo=gmail&logoColor=00e68a" alt="Email" /></a>
 </p>
 
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:00ff88,45:08733f,100:050b0a&height=120&section=footer" width="100%" alt="Emerald matrix footer" />
+  <strong>BUILD WITH PURPOSE · SECURE BY DESIGN · KEEP LEARNING</strong><br />
+  <sub>"Good engineering builds it. Good security questions it. Great engineering does both."</sub>
+</p>
+
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:00e68a,48:075b3c,100:080d12&height=125&section=footer" width="100%" alt="Emerald and dark footer" />
 </p>
