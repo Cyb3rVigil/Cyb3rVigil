@@ -1,9 +1,9 @@
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=venom&color=0:080d12,28:09251d,58:075b3c,100:00e68a&height=240&section=header&text=CYB3RVIGIL&fontSize=68&fontColor=f0fff8&animation=fadeIn&fontAlignY=36&desc=SOFTWARE%20DEVELOPMENT%20%20%7C%20%20CYBERSECURITY%20%20%7C%20%20SECURITY%20RESEARCH&descAlignY=64&descSize=13&descColor=9fffd1" width="100%" alt="Cyb3rVigil developer and cybersecurity banner" />
+  <img src="https://capsule-render.vercel.app/api?type=venom&color=0:080d12,28:09251d,58:075b3c,100:00e68a&height=240&section=header&text=CYB3RVIGIL&fontSize=68&fontColor=f0fff8&animation=fadeIn&fontAlignY=36&desc=OFFENSIVE%20SECURITY%20%20%7C%20%20ETHICAL%20HACKING%20%20%7C%20%20WEB%20SECURITY&descAlignY=64&descSize=13&descColor=9fffd1" width="100%" alt="Cyb3rVigil developer and cybersecurity banner" />
 </p>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=19&duration=2600&pause=900&color=00E68A&center=true&vCenter=true&width=820&height=48&lines=Abhinav+Satsangi+%7C+Cyb3rVigil;B.Tech+CSE+Student+%7C+Aspiring+Penetration+Tester;Building+with+Code.+Learning+through+Security.;Explore.+Engineer.+Test.+Document.+Improve." alt="Developer and cybersecurity introduction" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=19&duration=2600&pause=900&color=00E68A&center=true&vCenter=true&width=820&height=48&lines=Abhinav+Satsangi+%7C+Cyb3rVigil;B.Tech+CSE+Student+%7C+Cybersecurity+%26+Ethical+Hacking;Aspiring+Penetration+Tester+%7C+Bug+Bounty+Learner.;Explore.+Engineer.+Test.+Document.+Improve." alt="Developer and cybersecurity introduction" />
 </p>
 
 <p align="center">
@@ -13,7 +13,7 @@
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/DEVELOPMENT-Web%20%26%20Scripting-10251d?style=flat-square&labelColor=081710" alt="Web and scripting development" />
+  <img src="https://img.shields.io/badge/PRIMARY%20FOCUS-Offensive%20Security-10251d?style=flat-square&labelColor=081710" alt="Web and scripting development" />
   <img src="https://img.shields.io/badge/SECURITY-Web%20Application%20Security-10251d?style=flat-square&labelColor=081710" alt="Web application security" />
   <img src="https://img.shields.io/badge/ENVIRONMENT-Linux%20%2F%20Kali-10251d?style=flat-square&labelColor=081710" alt="Linux and Kali environment" />
   <img src="https://img.shields.io/badge/MINDSET-Always%20Learning-10251d?style=flat-square&labelColor=081710" alt="Always learning" />
@@ -26,8 +26,8 @@
     <td width="58%" valign="top">
       <h2>01 / About me</h2>
       <p>Hey! I'm <strong>Abhinav Satsangi</strong>, known online as <strong>Cyb3rVigil</strong>.</p>
-      <p>I'm a B.Tech Computer Science student interested in the intersection of <strong>software engineering and cybersecurity</strong>. I enjoy understanding how applications are designed, how systems communicate, and how security weaknesses can be identified and fixed.</p>
-      <p>I'm building my skills through programming, practical projects, authorised security labs, and technical documentation. My long-term goal is to become a strong penetration tester with a solid developer's understanding of the systems I assess.</p>
+      <p>I'm a B.Tech Computer Science student focused on <strong>cybersecurity, ethical hacking, and penetration testing</strong>. I'm especially interested in web application security, reconnaissance, vulnerability analysis, and understanding how to secure real-world systems.</p>
+      <p>I'm developing practical skills through authorised security labs, hands-on projects, scripting, and detailed technical write-ups. Programming and development are supporting skills that help me understand, assess, and secure applications.</p>
     </td>
     <td width="42%" valign="top">
       <h2>02 / Terminal identity</h2>
@@ -36,8 +36,8 @@
 
 IDENTITY   Abhinav Satsangi
 EDUCATION  B.Tech | Computer Science
-TRACK      Development + Cybersecurity
-BUILD      Web apps | Scripts | Projects
+TRACK      Cybersecurity + Ethical Hacking
+BUILD      Security labs | Scripts | Write-ups
 SECURITY   Web | Network | Linux
 LEARNING   Python | JavaScript | Bash
 STATUS     Learning. Building. Improving.
@@ -47,27 +47,27 @@ STATUS     Learning. Building. Improving.
   </tr>
 </table>
 
-## 03 / Two tracks. One engineering mindset.
+## 03 / Primary domain — cybersecurity & ethical hacking
 
 <table>
   <tr>
     <td width="50%" valign="top">
-      <h3>⌘ Software development</h3>
-      <p><strong>Design · Build · Debug · Improve</strong></p>
-      - Frontend fundamentals with HTML, CSS, and JavaScript
-      - Programming and scripting with Python, C, and Bash
-      - Browser storage, application logic, and user workflows
-      - Git, GitHub, project structure, and documentation
-      - Building practical projects with maintainability in mind
+      <h3>⌁ Offensive security & penetration testing</h3>
+      <p><strong>Recon · Enumerate · Validate · Report</strong></p>
+      - Web application security and HTTP fundamentals
+      - Reconnaissance, enumeration, and attack-surface mapping
+      - Authentication, access control, and input-validation testing
+      - Vulnerability analysis in authorised labs and CTFs
+      - Evidence collection, impact assessment, and remediation
     </td>
     <td width="50%" valign="top">
-      <h3>⌁ Cybersecurity</h3>
-      <p><strong>Understand · Enumerate · Validate · Report</strong></p>
-      - Web application security and HTTP fundamentals
-      - Networking, TCP/IP, DNS, and service discovery
-      - Linux fundamentals and security tooling
-      - Reconnaissance and vulnerability analysis in authorised labs
-      - Evidence collection, technical reporting, and remediation
+      <h3>⌘ Developer foundations for security</h3>
+      <p><strong>Code · Automate · Understand · Secure</strong></p>
+      - Python and Bash scripting for repeatable tasks
+      - JavaScript, HTML, CSS, and web application fundamentals
+      - Linux command line, Git, and debugging workflows
+      - Understanding application logic and data flows
+      - Building small utilities and documenting projects
     </td>
   </tr>
 </table>
@@ -95,7 +95,7 @@ STATUS     Learning. Building. Improving.
 
 <p align="center"><sub>This is my current technology and learning stack. I distinguish tools I am exploring from skills demonstrated in my repositories and practical work.</sub></p>
 
-## 05 / Featured engineering work
+## 05 / Projects & practical work
 
 <table>
   <tr>
@@ -132,7 +132,7 @@ STATUS     Learning. Building. Improving.
   </tr>
 </table>
 
-## 06 / Engineering workflow
+## 06 / Practical workflow
 
 <table>
   <tr>
@@ -184,12 +184,12 @@ I aim to write understandable code, keep projects organised, validate inputs, te
   - Include defensive recommendations with technical findings.
 </details>
 
-## 08 / Current learning roadmap
+## 08 / Current cybersecurity learning roadmap
 
 <table>
   <tr>
     <td width="50%" valign="top">
-      **DEVELOPER TRACK**
+      **SUPPORTING DEVELOPMENT SKILLS**
 
       - Strengthen Python and JavaScript
       - Build and improve practical web applications
@@ -197,7 +197,7 @@ I aim to write understandable code, keep projects organised, validate inputs, te
       - Create small automation utilities
     </td>
     <td width="50%" valign="top">
-      **CYBERSECURITY TRACK**
+      **PRIMARY CYBERSECURITY TRACK**
 
       - Strengthen networking and Linux fundamentals
       - Study HTTP and modern web application security
@@ -207,16 +207,18 @@ I aim to write understandable code, keep projects organised, validate inputs, te
   </tr>
 </table>
 
-## 09 / GitHub analytics
+## 09 / GitHub activity
 
 <p align="center">
-  <img height="170" src="https://github-stats-extended.vercel.app/api?username=Cyb3rVigil&show_icons=true&theme=transparent&hide_border=true&title_color=00e68a&icon_color=00e68a&text_color=c9d1d9&rank_icon=github" alt="GitHub statistics" />
-  <img height="170" src="https://github-stats-extended.vercel.app/api/top-langs/?username=Cyb3rVigil&layout=compact&theme=transparent&hide_border=true&title_color=00e68a&text_color=c9d1d9&langs_count=6" alt="Most used languages" />
+  <img width="49%" src="./profile/stats.svg" alt="GitHub statistics for Cyb3rVigil" />
+  <img width="49%" src="./profile/top-langs.svg" alt="Most used languages for Cyb3rVigil" />
 </p>
 
 <p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=Cyb3rVigil&theme=transparent&hide_border=true&ring=00e68a&fire=00e68a&currStreakLabel=00e68a" alt="GitHub contribution streak" />
+  <img width="75%" src="./profile/streak.svg" alt="GitHub contribution streak for Cyb3rVigil" />
 </p>
+
+<sub>These cards are generated and committed to this repository by GitHub Actions. They refresh daily and do not depend on third-party image-hosting endpoints.</sub>
 
 ## 10 / Connect
 
@@ -228,7 +230,7 @@ I aim to write understandable code, keep projects organised, validate inputs, te
 
 <p align="center">
   <strong>BUILD WITH PURPOSE · SECURE BY DESIGN · KEEP LEARNING</strong><br />
-  <sub>"Good engineering builds it. Good security questions it. Great engineering does both."</sub>
+  <sub>"Think like an attacker. Build like a defender. Test ethically."</sub>
 </p>
 
 <p align="center">
