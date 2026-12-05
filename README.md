@@ -210,8 +210,8 @@ I aim to write understandable code, keep projects organised, validate inputs, te
 ## 09 / GitHub analytics
 
 <p align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=Cyb3rVigil&show_icons=true&theme=transparent&hide_border=true&title_color=00e68a&icon_color=00e68a&text_color=c9d1d9&rank_icon=github" alt="GitHub statistics" />
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Cyb3rVigil&layout=compact&theme=transparent&hide_border=true&title_color=00e68a&text_color=c9d1d9&langs_count=6" alt="Most used languages" />
+  <img height="170" src="https://github-stats-extended.vercel.app/api?username=Cyb3rVigil&show_icons=true&theme=transparent&hide_border=true&title_color=00e68a&icon_color=00e68a&text_color=c9d1d9&rank_icon=github" alt="GitHub statistics" />
+  <img height="170" src="https://github-stats-extended.vercel.app/api/top-langs/?username=Cyb3rVigil&layout=compact&theme=transparent&hide_border=true&title_color=00e68a&text_color=c9d1d9&langs_count=6" alt="Most used languages" />
 </p>
 
 <p align="center">
