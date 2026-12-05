@@ -210,15 +210,15 @@ I aim to write understandable code, keep projects organised, validate inputs, te
 ## 09 / GitHub activity
 
 <p align="center">
-  <img width="49%" src="./profile/stats.svg" alt="GitHub statistics for Cyb3rVigil" />
-  <img width="49%" src="./profile/top-langs.svg" alt="Most used languages for Cyb3rVigil" />
+  <img width="49%" src="./profile/stats.svg?v=github-actions" alt="GitHub statistics for Cyb3rVigil" />
+  <img width="49%" src="./profile/top-langs.svg?v=github-actions" alt="Most used languages for Cyb3rVigil" />
 </p>
 
 <p align="center">
-  <img width="75%" src="./profile/streak.svg" alt="GitHub contribution streak for Cyb3rVigil" />
+  <img width="75%" src="./profile/streak.svg?v=github-actions" alt="GitHub contribution streak for Cyb3rVigil" />
 </p>
 
-<sub>These cards are generated and committed to this repository by GitHub Actions. They refresh daily and do not depend on third-party image-hosting endpoints.</sub>
+<sub>Automatically refreshed every day from GitHub activity. Stats and language cards are generated with GitHub Stats Extended; the contribution calendar and streak are calculated from GitHub's contribution API. Cards update after the scheduled workflow completes.</sub>
 
 ## 10 / Connect
 
