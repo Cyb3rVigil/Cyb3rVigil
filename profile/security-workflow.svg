@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="170" viewBox="0 0 1200 170" role="img" aria-labelledby="title desc">
+  <title id="title">Security workflow</title>
+  <desc id="desc">Five stages: define scope, map the surface, inspect, verify, and report.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="0"><stop stop-color="#08110e"/><stop offset=".5" stop-color="#0c2119"/><stop offset="1" stop-color="#08110e"/></linearGradient>
+    <linearGradient id="line" x1="0" y1="0" x2="1" y2="0"><stop stop-color="#176244"/><stop offset=".5" stop-color="#00e68a"/><stop offset="1" stop-color="#176244"/></linearGradient>
+  </defs>
+  <rect width="1200" height="170" rx="14" fill="url(#bg)" stroke="#1d4b38"/>
+  <path d="M130 63H1070" stroke="#173c2e" stroke-width="5" stroke-linecap="round"/>
+  <path d="M130 63H1070" stroke="url(#line)" stroke-width="2" stroke-linecap="round"/>
+  <g font-family="Arial, Helvetica, sans-serif" text-anchor="middle">
+    <g transform="translate(130 63)">
+      <circle r="24" fill="#0b2c20" stroke="#42d99a" stroke-width="2"/><text y="6" fill="#caffea" font-family="monospace" font-size="16" font-weight="700">01</text>
+      <text y="56" fill="#e9fff5" font-size="14" font-weight="700">SCOPE</text><text y="76" fill="#83bca2" font-size="10">Permission & boundaries</text>
+    </g>
+    <g transform="translate(365 63)">
+      <circle r="24" fill="#0b2c20" stroke="#42d99a" stroke-width="2"/><text y="6" fill="#caffea" font-family="monospace" font-size="16" font-weight="700">02</text>
+      <text y="56" fill="#e9fff5" font-size="14" font-weight="700">MAP</text><text y="76" fill="#83bca2" font-size="10">Understand the surface</text>
+    </g>
+    <g transform="translate(600 63)">
+      <circle r="24" fill="#0b2c20" stroke="#42d99a" stroke-width="2"/><text y="6" fill="#caffea" font-family="monospace" font-size="16" font-weight="700">03</text>
+      <text y="56" fill="#e9fff5" font-size="14" font-weight="700">INSPECT</text><text y="76" fill="#83bca2" font-size="10">Enumerate & analyse</text>
+    </g>
+    <g transform="translate(835 63)">
+      <circle r="24" fill="#0b2c20" stroke="#42d99a" stroke-width="2"/><text y="6" fill="#caffea" font-family="monospace" font-size="16" font-weight="700">04</text>
+      <text y="56" fill="#e9fff5" font-size="14" font-weight="700">VERIFY</text><text y="76" fill="#83bca2" font-size="10">Validate with evidence</text>
+    </g>
+    <g transform="translate(1070 63)">
+      <circle r="24" fill="#0b2c20" stroke="#42d99a" stroke-width="2"/><text y="6" fill="#caffea" font-family="monospace" font-size="16" font-weight="700">05</text>
+      <text y="56" fill="#e9fff5" font-size="14" font-weight="700">REPORT</text><text y="76" fill="#83bca2" font-size="10">Impact & remediation</text>
+    </g>
+  </g>
+  <text x="600" y="154" text-anchor="middle" fill="#63b58f" font-family="monospace" font-size="9" letter-spacing="2">AUTHORISED TESTING  ·  REPRODUCIBLE EVIDENCE  ·  RESPONSIBLE DISCLOSURE</text>
+</svg>
