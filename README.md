@@ -152,60 +152,166 @@ principle   Evidence over claims</code></pre>
 
 ## 05 / Learning archive
 
-The cybersecurity archive keeps source evidence separate from retrospective study notes.
-
-| Collection | What it contains |
-|---|---|
-| **TryHackMe evidence** | Dated profile, badge, skill, activity, and completed-room screenshots |
-| **Networking** | OSI model, packets and frames, LAN fundamentals, DNS, and HTTP |
-| **Web security** | Broken Access Control learning reference and web fundamentals |
-| **Security foundations** | CIA triad, career awareness, and responsible lab workflow |
-| **Tools & wireless** | Introductory Nmap, Hydra, and wireless LAN security notes |
-| **AI foundations** | Study notes on AI models, data, and risk |
-
-<p align="center">
-  <a href="https://github.com/Cyb3rVigil/cybersecurity-learning-archive"><img src="https://img.shields.io/badge/OPEN%20THE%20LEARNING%20ARCHIVE-00a86b?style=for-the-badge&logo=github&logoColor=white" alt="Open cybersecurity learning archive" /></a>
-  &nbsp;
-  <a href="https://tryhackme.com/p/Cyb3rV1gil"><img src="https://img.shields.io/badge/VIEW%20TRYHACKME%20PROFILE-123b2b?style=for-the-badge&logo=tryhackme&logoColor=9fffd1" alt="View TryHackMe profile" /></a>
-</p>
-
-<sub>Historical snapshot: archived TryHackMe screenshots dated December 3, 2026 show a capability score of 39, a Top 8% ranking, a highest streak of 25 days, and 1,270 events during the previous year. These are historical values, not live statistics. Room records are retrospective summaries based on retained evidence and do not recreate missing task-by-task walkthroughs.</sub>
-
-## 06 / My approach to security
-
-<p align="center">
-  <img src="https://img.shields.io/badge/01-SCOPE-111c17?style=for-the-badge" alt="Scope" />
-  <img src="https://img.shields.io/badge/02-UNDERSTAND-111c17?style=for-the-badge" alt="Understand" />
-  <img src="https://img.shields.io/badge/03-ENUMERATE-111c17?style=for-the-badge" alt="Enumerate" />
-  <img src="https://img.shields.io/badge/04-VALIDATE-111c17?style=for-the-badge" alt="Validate" />
-  <img src="https://img.shields.io/badge/05-DOCUMENT-111c17?style=for-the-badge" alt="Document" />
-</p>
-
-I practise only in intentionally vulnerable labs, CTFs, systems I own, or environments where explicit authorisation exists. I respect scope, rate limits, platform terms, and responsible-disclosure requirements. I aim to document impact, limitations, and defensive remediation alongside technical observations.
+A structured record of cybersecurity study, platform activity, and retained learning evidence. The archive separates original source material from retrospective notes and independent educational write-ups.
 
 <table>
   <tr>
     <td width="50%" valign="top">
-      <strong>SECURITY PRIORITIES</strong>
+      <h3>01 &nbsp; Platform evidence</h3>
+      <p>Historical TryHackMe screenshots and profile records preserved with their capture date.</p>
       <ul>
-        <li>Web application security fundamentals</li>
-        <li>Authentication and access-control testing</li>
-        <li>Networking, Linux, and enumeration</li>
+        <li><a href="https://github.com/Cyb3rVigil/cybersecurity-learning-archive/tree/main/evidence/tryhackme">TryHackMe evidence library</a></li>
+        <li><a href="https://github.com/Cyb3rVigil/cybersecurity-learning-archive/blob/main/evidence/tryhackme/room-index.md">Completed-room index</a></li>
+        <li><a href="https://tryhackme.com/p/Cyb3rV1gil">Public TryHackMe profile</a></li>
+      </ul>
+      <p><sub>Includes profile, badge, skill-matrix, activity, and completed-room evidence retained from the supplied archive.</sub></p>
+    </td>
+    <td width="50%" valign="top">
+      <h3>02 &nbsp; Retrospective room records</h3>
+      <p>Evidence-led summaries for room titles visible in the archived screenshots, without inventing missing task steps or results.</p>
+      <ul>
+        <li><a href="https://github.com/Cyb3rVigil/cybersecurity-learning-archive/tree/main/room-records">Room-record collection</a></li>
+        <li><a href="https://github.com/Cyb3rVigil/cybersecurity-learning-archive/tree/main/templates">Documentation templates</a></li>
+      </ul>
+      <p><sub>Original walkthroughs are not reconstructed where the original notes were not retained.</sub></p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>03 &nbsp; Technical study notes</h3>
+      <p>Thirteen topic-based educational write-ups, available as Markdown and Word documents.</p>
+      <ul>
+        <li><a href="https://github.com/Cyb3rVigil/cybersecurity-learning-archive/tree/main/writeups">Browse all write-ups</a></li>
+        <li>Networking: OSI, packets and frames, LAN, DNS, HTTP</li>
+        <li>Security: CIA triad, Broken Access Control, wireless security</li>
+        <li>Tools: introductory Nmap and Hydra concepts</li>
       </ul>
     </td>
     <td width="50%" valign="top">
-      <strong>ENGINEERING PRIORITIES</strong>
+      <h3>04 &nbsp; Learning activity index</h3>
+      <p>A curated index of selected security-related topics from the retained LinkedIn activity export.</p>
       <ul>
-        <li>Python and Bash automation</li>
-        <li>JavaScript and application logic</li>
-        <li>Clear technical writing and reporting</li>
+        <li><a href="https://github.com/Cyb3rVigil/cybersecurity-learning-archive/blob/main/social-sources/linkedin-activity-index.md">LinkedIn activity index</a></li>
+        <li>Security fundamentals and web concepts</li>
+        <li>Learning programmes and technical exposure</li>
       </ul>
     </td>
   </tr>
 </table>
 
----
+### Evidence snapshot · 03 December 2026
 
+<table>
+  <tr>
+    <td align="center" width="25%">
+      <h2>39</h2>
+      <sub>Capability score</sub>
+    </td>
+    <td align="center" width="25%">
+      <h2>Top 8%</h2>
+      <sub>Platform ranking</sub>
+    </td>
+    <td align="center" width="25%">
+      <h2>25 days</h2>
+      <sub>Highest streak</sub>
+    </td>
+    <td align="center" width="25%">
+      <h2>1,270</h2>
+      <sub>Events · previous year</sub>
+    </td>
+  </tr>
+</table>
+
+<p align="center">
+  <a href="https://github.com/Cyb3rVigil/cybersecurity-learning-archive"><img src="https://img.shields.io/badge/OPEN%20CYBERSECURITY%20ARCHIVE-00a86b?style=for-the-badge&logo=github&logoColor=white" alt="Open cybersecurity archive" /></a>
+</p>
+
+<sub>These metrics are transcribed from the archived TryHackMe screenshots dated December 3, 2026. They are historical snapshot values, not live metrics. Technical write-ups are educational notes; retrospective room records are not equivalent to recovered task-by-task walkthroughs or independently reproduced security assessments.</sub>
+
+## 06 / My approach to security
+
+I treat security testing as a controlled engineering process: establish permission and boundaries first, understand the system, investigate methodically, validate observations, and communicate the result in a form that can be reviewed and acted upon.
+
+<p align="center">
+  <img src="https://img.shields.io/badge/01-SCOPE-111c17?style=for-the-badge" alt="Scope" />
+  <img src="https://img.shields.io/badge/02-RECONNAISSANCE-111c17?style=for-the-badge" alt="Reconnaissance" />
+  <img src="https://img.shields.io/badge/03-ENUMERATION-111c17?style=for-the-badge" alt="Enumeration" />
+  <img src="https://img.shields.io/badge/04-VALIDATION-111c17?style=for-the-badge" alt="Validation" />
+  <img src="https://img.shields.io/badge/05-REPORTING-111c17?style=for-the-badge" alt="Reporting" />
+</p>
+
+<table>
+  <tr>
+    <th width="22%">Phase</th>
+    <th width="48%">What I focus on</th>
+    <th width="30%">Expected record</th>
+  </tr>
+  <tr>
+    <td><strong>01 · Scope</strong></td>
+    <td>Confirm written permission, in-scope assets, exclusions, testing windows, and rules of engagement.</td>
+    <td>Authorisation and scope notes</td>
+  </tr>
+  <tr>
+    <td><strong>02 · Reconnaissance</strong></td>
+    <td>Understand the authorised system's exposed surface, technologies, entry points, and available documentation.</td>
+    <td>Asset and attack-surface map</td>
+  </tr>
+  <tr>
+    <td><strong>03 · Enumeration</strong></td>
+    <td>Inspect relevant services, endpoints, parameters, roles, authentication flows, and trust boundaries.</td>
+    <td>Observed behaviour and test cases</td>
+  </tr>
+  <tr>
+    <td><strong>04 · Validation</strong></td>
+    <td>Use minimal, non-destructive checks; compare expected and actual behaviour; confirm reproducibility.</td>
+    <td>Sanitised evidence and limitations</td>
+  </tr>
+  <tr>
+    <td><strong>05 · Reporting</strong></td>
+    <td>Explain impact, preconditions, reproduction at a safe level, likely root cause, and practical remediation.</td>
+    <td>Clear finding and remediation notes</td>
+  </tr>
+</table>
+
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>Testing boundaries</h3>
+      <ul>
+        <li>Work only on owned systems, intentionally vulnerable labs, CTFs, or targets with explicit authorisation.</li>
+        <li>Stay within approved scope, rate limits, and platform rules.</li>
+        <li>Avoid destructive actions and unnecessary access to sensitive information.</li>
+        <li>Do not publish credentials, tokens, personal data, or unapproved findings.</li>
+      </ul>
+    </td>
+    <td width="50%" valign="top">
+      <h3>Quality of a technical finding</h3>
+      <ul>
+        <li>Separate direct observations from assumptions.</li>
+        <li>Retain sanitised, relevant, and reproducible evidence.</li>
+        <li>Describe impact without exaggeration.</li>
+        <li>Include root-cause reasoning and actionable defensive guidance.</li>
+      </ul>
+    </td>
+  </tr>
+</table>
+
+**My working priorities**
+
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <strong>SECURITY</strong><br />
+      Web application fundamentals · Authentication and access control · Networking and Linux · Reconnaissance and safe validation
+    </td>
+    <td width="50%" valign="top">
+      <strong>ENGINEERING</strong><br />
+      Python and Bash scripting · JavaScript and application logic · Structured documentation · Clear technical reporting
+    </td>
+  </tr>
+</table>
+
+---
 ## 07 / GitHub activity
 
 <table>
