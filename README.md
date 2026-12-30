@@ -22,7 +22,7 @@
 <p align="center">
   <a href="https://github.com/Cyb3rVigil?tab=repositories"><img src="https://img.shields.io/badge/PROJECTS-EXPLORE-10251d?style=for-the-badge&logo=github&logoColor=9fffd1" alt="Explore repositories" /></a>
   <a href="https://tryhackme.com/p/Cyb3rV1gil"><img src="https://img.shields.io/badge/TRYHACKME-LEARNING%20PROFILE-10251d?style=for-the-badge&logo=tryhackme&logoColor=9fffd1" alt="TryHackMe profile" /></a>
-  <a href="https://www.linkedin.com/in/cyb3rvigil/"><img src="https://img.shields.io/badge/LINKEDIN-CONNECT-10251d?style=for-the-badge&logo=linkedin&logoColor=9fffd1" alt="LinkedIn profile" /></a>
+  <a href="https://www.linkedin.com/in/cyb3rv1gil/"><img src="https://img.shields.io/badge/LINKEDIN-CONNECT-10251d?style=for-the-badge&logo=linkedin&logoColor=9fffd1" alt="LinkedIn profile" /></a>
   <a href="mailto:official.cyb3rvigil@gmail.com"><img src="https://img.shields.io/badge/EMAIL-CONTACT-10251d?style=for-the-badge&logo=gmail&logoColor=9fffd1" alt="Email contact" /></a>
 </p>
 
@@ -342,7 +342,7 @@ I treat security testing as a controlled engineering process: establish permissi
 
 <p align="center">
   <a href="https://github.com/Cyb3rVigil"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
-  <a href="https://www.linkedin.com/in/cyb3rvigil/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  <a href="https://www.linkedin.com/in/cyb3rv1gil/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
   <a href="https://tryhackme.com/p/Cyb3rV1gil"><img src="https://img.shields.io/badge/TryHackMe-212C42?style=for-the-badge&logo=tryhackme&logoColor=white" alt="TryHackMe" /></a>
   <a href="https://x.com/Cyb3rV1gil"><img src="https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white" alt="X" /></a>
   <a href="mailto:official.cyb3rvigil@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
