@@ -6,6 +6,7 @@ on:
       - main
     paths:
       - ".github/workflows/update-profile-cards.yml"
+      - "profile/**"
       - "scripts/generate_streak.py"
       - "README.md"
   schedule:
@@ -30,6 +31,15 @@ jobs:
           ref: refs/heads/main
           fetch-depth: 0
           persist-credentials: true
+
+      - name: Generate animated contribution snake
+        # Platane/snk v3 pinned to its resolved commit SHA.
+        uses: Platane/snk/svg-only@d8f6715049803e982ee5ff501b6b9b7d5deeb09b
+        with:
+          github_user_name: Cyb3rVigil
+          outputs: |
+            profile/github-contribution-grid-snake.svg?color_snake=%2300e68a&color_dots=%23ebedf0,%239be9a8,%2340c463,%2330a14e,%2321612c
+            profile/github-contribution-grid-snake-dark.svg?palette=github-dark&color_snake=%2300e68a&color_dots=%230d1117,%230b3d2e,%230b8054,%2300b875,%2300e68a
 
       - name: Generate GitHub statistics card
         uses: stats-organization/github-readme-stats-action@v2
