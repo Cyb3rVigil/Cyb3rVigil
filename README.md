@@ -201,32 +201,19 @@ A structured record of cybersecurity study, platform activity, and retained lear
 
 ### Evidence snapshot · 03 December 2026
 
-<table>
-  <tr>
-    <td align="center" width="25%">
-      <h2>39</h2>
-      <sub>Capability score</sub>
-    </td>
-    <td align="center" width="25%">
-      <h2>Top 8%</h2>
-      <sub>Platform ranking</sub>
-    </td>
-    <td align="center" width="25%">
-      <h2>25 days</h2>
-      <sub>Highest streak</sub>
-    </td>
-    <td align="center" width="25%">
-      <h2>1,270</h2>
-      <sub>Events · previous year</sub>
-    </td>
-  </tr>
-</table>
-
 <p align="center">
-  <a href="https://github.com/Cyb3rVigil/cybersecurity-learning-archive"><img src="https://img.shields.io/badge/OPEN%20CYBERSECURITY%20ARCHIVE-00a86b?style=for-the-badge&logo=github&logoColor=white" alt="Open cybersecurity archive" /></a>
+  <a href="https://github.com/Cyb3rVigil/cybersecurity-learning-archive/blob/main/evidence/tryhackme/snapshots/2026-12-03/profile/profile-overview.png">
+    <img src="./profile/tryhackme-snapshot.svg" width="100%" alt="TryHackMe historical snapshot: capability score 39, Top 8 percent ranking, 25-day highest streak, and 1,270 yearly events, captured December 3, 2026" />
+  </a>
 </p>
 
-<sub>These metrics are transcribed from the archived TryHackMe screenshots dated December 3, 2026. They are historical snapshot values, not live metrics. Technical write-ups are educational notes; retrospective room records are not equivalent to recovered task-by-task walkthroughs or independently reproduced security assessments.</sub>
+<p align="center">
+  <a href="https://github.com/Cyb3rVigil/cybersecurity-learning-archive/tree/main/evidence/tryhackme/snapshots/2026-12-03">
+    <img src="https://img.shields.io/badge/VIEW%20ORIGINAL%20EVIDENCE-123b2b?style=for-the-badge&logo=github&logoColor=9fffd1" alt="View original archived evidence" />
+  </a>
+</p>
+
+<sub>Historical values transcribed from the archived TryHackMe profile screenshot captured on December 3, 2026. They are not live statistics. Select the panel to open the original screenshot. The archive preserves source evidence separately from retrospective room notes and educational write-ups.</sub>
 
 ## 06 / My approach to security
 
