@@ -159,7 +159,7 @@ for item in days:
 week_count = max_column + 1
 grid_end_x = grid_x + week_count * step
 divider_x = grid_end_x + 28
-width = max(1160, divider_x + 290)
+width = max(1194, divider_x + 323)
 height = 270
 
 # Compact two-column metric tiles to the right of the contribution calendar.
