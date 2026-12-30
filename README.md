@@ -302,21 +302,27 @@ I treat security testing as a controlled engineering process: establish permissi
 ## 07 / GitHub activity
 
 <p align="center">
-  <img src="./profile/stats.svg" width="49%" alt="GitHub statistics: repositories, stars, commits and contribution rank" />
-  <img src="./profile/top-langs.svg" width="49%" alt="Most-used programming languages" />
+  <img src="./profile/stats.svg" width="49%" alt="GitHub overview: commits, pull requests, issues and stars" />
+  <img src="./profile/top-langs.svg" width="49%" alt="Language distribution across public repositories" />
 </p>
 
-<p align="center">
-  <img src="./profile/github-contribution-grid-snake.svg" width="100%" alt="Animated contribution graph generated from the GitHub contribution calendar" />
-</p>
+<p align="center"><sub>PUBLIC REPOSITORY METRICS &nbsp;·&nbsp; LANGUAGE DISTRIBUTION</sub></p>
 
 <p align="center">
-  <img src="./profile/streak.svg" width="100%" alt="GitHub contribution streak and activity calendar" />
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./profile/github-contribution-grid-snake-dark.gif" />
+    <source media="(prefers-color-scheme: light)" srcset="./profile/github-contribution-grid-snake-light.gif" />
+    <img src="./profile/github-contribution-grid-snake-dark.gif" width="100%" alt="Animated emerald contribution Snake moving across the GitHub contribution graph" />
+  </picture>
 </p>
 
+<p align="center"><sub>CONTRIBUTION SNAKE &nbsp;·&nbsp; GENERATED FROM THE GITHUB CONTRIBUTION CALENDAR</sub></p>
+
 <p align="center">
-  <sub>Live activity cards are refreshed automatically by GitHub Actions. The contribution animation follows the public GitHub contribution calendar; statistics may take a short time to refresh after new activity.</sub>
+  <img src="./profile/streak.svg" width="100%" alt="GitHub contribution calendar for the last 365 days with total contributions, active days, current streak and longest streak" />
 </p>
+
+<p align="center"><sub>Activity cards and animation refresh automatically through GitHub Actions. The calendar reports the last 365 days; metrics update after the scheduled workflow completes successfully.</sub></p>
 
 ## 08 / Connect
 
