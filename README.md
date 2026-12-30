@@ -302,29 +302,21 @@ I treat security testing as a controlled engineering process: establish permissi
 ## 07 / GitHub activity
 
 <p align="center">
-  <img src="./profile/stats.svg?v=github-actions" width="49%" alt="GitHub statistics for Cyb3rVigil" />
-  <img src="./profile/top-langs.svg?v=github-actions" width="49%" alt="Most-used programming languages for Cyb3rVigil" />
+  <img src="./profile/stats.svg" width="49%" alt="GitHub statistics: repositories, stars, commits and contribution rank" />
+  <img src="./profile/top-langs.svg" width="49%" alt="Most-used programming languages" />
 </p>
-
-### Contribution activity · animated
 
 <p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./profile/github-contribution-grid-snake-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="./profile/github-contribution-grid-snake.svg" />
-    <img src="./profile/github-contribution-grid-snake.svg" width="100%" alt="Animated GitHub contribution graph for Cyb3rVigil" />
-  </picture>
+  <img src="./profile/github-contribution-grid-snake.svg" width="100%" alt="Animated contribution graph generated from the GitHub contribution calendar" />
 </p>
-
-<p align="center"><sub>The contribution snake is generated from GitHub's contribution calendar and loops through the activity grid. Its SVG is rebuilt automatically by GitHub Actions.</sub></p>
-
-### Contribution calendar · streak details
 
 <p align="center">
-  <img src="./profile/streak.svg?v=github-actions" width="100%" alt="GitHub contribution calendar with current and longest streak details" />
+  <img src="./profile/streak.svg" width="100%" alt="GitHub contribution streak and activity calendar" />
 </p>
 
-<p align="center"><sub>Statistics, language distribution, calendar, and streak details are refreshed by the profile workflow. Updates appear after the scheduled workflow completes successfully; temporary GitHub or upstream service delays may affect rendering.</sub></p>
+<p align="center">
+  <sub>Live activity cards are refreshed automatically by GitHub Actions. The contribution animation follows the public GitHub contribution calendar; statistics may take a short time to refresh after new activity.</sub>
+</p>
 
 ## 08 / Connect
 
