@@ -16,14 +16,16 @@ on:
 permissions:
   contents: write
 
+# Do not cancel an in-progress refresh if another profile file is updated.
 concurrency:
   group: profile-cards
-  cancel-in-progress: true
+  cancel-in-progress: false
 
 jobs:
   generate-cards:
     runs-on: ubuntu-latest
-    timeout-minutes: 15
+    timeout-minutes: 20
+
     steps:
       - name: Check out main branch
         uses: actions/checkout@v6
@@ -32,20 +34,22 @@ jobs:
           fetch-depth: 0
           persist-credentials: true
 
-      - name: Generate animated contribution snake
+      - name: Generate animated contribution Snake (SVG + GIF)
         # Platane/snk v3 pinned to its resolved commit SHA.
-        uses: Platane/snk/svg-only@d8f6715049803e982ee5ff501b6b9b7d5deeb09b
+        uses: Platane/snk@d8f6715049803e982ee5ff501b6b9b7d5deeb09b
         with:
           github_user_name: Cyb3rVigil
           outputs: |
             profile/github-contribution-grid-snake.svg?color_snake=%2300e68a&color_dots=%23ebedf0,%239be9a8,%2340c463,%2330a14e,%2321612c
             profile/github-contribution-grid-snake-dark.svg?palette=github-dark&color_snake=%2300e68a&color_dots=%230d1117,%230b3d2e,%230b8054,%2300b875,%2300e68a
+            profile/github-contribution-grid-snake-light.gif?color_snake=%23008750&color_dots=%23ffffff,%23d7f5e5,%239ce8bf,%2348c98b,%230b7547&color_background=%23ffffff
+            profile/github-contribution-grid-snake-dark.gif?color_snake=%2300e68a&color_dots=%230d1117,%230b3d2e,%230b8054,%2300b875,%2300e68a&color_background=%230d1117
 
       - name: Generate GitHub statistics card
         uses: stats-organization/github-readme-stats-action@v2
         with:
           card: stats
-          options: username=Cyb3rVigil&show_icons=true&theme=transparent&hide_border=true&title_color=00e68a&icon_color=00e68a&text_color=c9d1d9&rank_icon=github
+          options: username=Cyb3rVigil&show_icons=true&hide_rank=true&include_all_commits=true&card_width=467&theme=transparent&hide_border=true&title_color=00e68a&icon_color=00e68a&text_color=c9d1d9&custom_title=GITHUB%20OVERVIEW
           path: profile/stats.svg
           token: ${{ secrets.GITHUB_TOKEN }}
           fail_on_error: true
@@ -54,24 +58,58 @@ jobs:
         uses: stats-organization/github-readme-stats-action@v2
         with:
           card: top-langs
-          options: username=Cyb3rVigil&layout=compact&langs_count=6&theme=transparent&hide_border=true&title_color=00e68a&text_color=c9d1d9
+          options: username=Cyb3rVigil&layout=compact&langs_count=5&card_width=467&theme=transparent&hide_border=true&title_color=00e68a&text_color=c9d1d9&custom_title=LANGUAGE%20DISTRIBUTION
           path: profile/top-langs.svg
           token: ${{ secrets.GITHUB_TOKEN }}
           fail_on_error: true
 
-      - name: Generate contribution calendar and streak
+      - name: Generate contribution calendar and streak metrics
         env:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: python3 scripts/generate_streak.py
 
-      - name: Commit refreshed SVG cards
+      - name: Validate generated profile assets
+        run: |
+          set -euo pipefail
+          test -s profile/stats.svg
+          test -s profile/top-langs.svg
+          test -s profile/streak.svg
+          test -s profile/github-contribution-grid-snake.svg
+          test -s profile/github-contribution-grid-snake-dark.svg
+          test -s profile/github-contribution-grid-snake-light.gif
+          test -s profile/github-contribution-grid-snake-dark.gif
+          python3 - <<'PY'
+          from pathlib import Path
+          import xml.etree.ElementTree as ET
+
+          for path in [
+              "profile/stats.svg",
+              "profile/top-langs.svg",
+              "profile/streak.svg",
+              "profile/github-contribution-grid-snake.svg",
+              "profile/github-contribution-grid-snake-dark.svg",
+          ]:
+              ET.parse(path)
+              print(f"Validated SVG: {path}")
+
+          for path in [
+              "profile/github-contribution-grid-snake-light.gif",
+              "profile/github-contribution-grid-snake-dark.gif",
+          ]:
+              data = Path(path).read_bytes()
+              if not (data.startswith(b"GIF87a") or data.startswith(b"GIF89a")):
+                  raise SystemExit(f"Invalid GIF output: {path}")
+              print(f"Validated GIF: {path} ({len(data):,} bytes)")
+          PY
+
+      - name: Commit refreshed profile assets
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add profile/*.svg
+          git add profile/*.svg profile/*.gif
           if git diff --cached --quiet; then
-            echo "Cards are already up to date."
+            echo "Profile assets are already up to date."
             exit 0
           fi
-          git commit -m "chore: refresh GitHub profile activity cards"
+          git commit -m "chore: refresh GitHub profile activity assets"
           git push origin HEAD:main
