@@ -301,12 +301,23 @@ I treat security testing as a controlled engineering process: establish permissi
 ---
 ## 07 / GitHub activity
 
-<p align="center">
-  <img src="./profile/stats.svg" width="49%" alt="GitHub overview: commits, pull requests, issues and stars" />
-  <img src="./profile/top-langs.svg" width="49%" alt="Language distribution across public repositories" />
-</p>
+<table>
+  <tr>
+    <td width="50%" align="center" valign="top">
+      <img src="./profile/stats.svg" width="100%" alt="GitHub overview: commits, pull requests, issues and stars" />
+    </td>
+    <td width="50%" align="center" valign="top">
+      <img src="./profile/top-langs.svg" width="100%" alt="Language distribution across public repositories" />
+    </td>
+  </tr>
+</table>
 
 <p align="center"><sub>PUBLIC REPOSITORY METRICS &nbsp;·&nbsp; LANGUAGE DISTRIBUTION</sub></p>
+
+<p align="center">
+  <strong>CONTRIBUTION ACTIVITY</strong><br />
+  <sub>ANIMATED FROM THE PUBLIC GITHUB CONTRIBUTION CALENDAR</sub>
+</p>
 
 <p align="center">
   <picture>
@@ -316,13 +327,16 @@ I treat security testing as a controlled engineering process: establish permissi
   </picture>
 </p>
 
-<p align="center"><sub>CONTRIBUTION SNAKE &nbsp;·&nbsp; GENERATED FROM THE GITHUB CONTRIBUTION CALENDAR</sub></p>
+<p align="center">
+  <strong>365-DAY CONTRIBUTION HISTORY</strong><br />
+  <sub>TOTAL CONTRIBUTIONS &nbsp;·&nbsp; ACTIVE DAYS &nbsp;·&nbsp; CURRENT STREAK &nbsp;·&nbsp; LONGEST STREAK</sub>
+</p>
 
 <p align="center">
   <img src="./profile/streak.svg" width="100%" alt="GitHub contribution calendar for the last 365 days with total contributions, active days, current streak and longest streak" />
 </p>
 
-<p align="center"><sub>Activity cards and animation refresh automatically through GitHub Actions. The calendar reports the last 365 days; metrics update after the scheduled workflow completes successfully.</sub></p>
+<p align="center"><sub>All activity visuals refresh automatically through GitHub Actions. The contribution history is calculated from GitHub's contribution calendar and updated after a successful workflow run.</sub></p>
 
 ## 08 / Connect
 
